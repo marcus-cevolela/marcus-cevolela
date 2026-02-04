@@ -1,5 +1,5 @@
 # Olá! Sou o Marcus Vinícius. 👋🏽
-### Tenho 18 anos, sou aluno de Sistemas de Computação pela UFF e me dedico aos estudos de programação e designer gráfico há mais ou menos 3 anos e meio. 
+### Tenho 19 anos, atualmente sou aluno de Ciência da Computação pela UVA e me dedico aos estudos de programação e designer gráfico há mais ou menos 3 anos e meio. 
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcus-cevolela-355644292/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Marcus-Vinicius-Cevolela)
 
