@@ -24,7 +24,7 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## 🧑🏾‍💻 Sobre mim
 
 ### 🇧🇷
 
@@ -99,7 +99,7 @@ My current goal is to grow as a **Full Stack Developer**, improving my knowledge
 
 Projeto desenvolvido com **Python + FastAPI**, explorando desenvolvimento Back-End, APIs REST, CRUD, filtros, paginação, schemas, models e organização em camadas.
 
-**Stack:** `Python` `FastAPI` `SQLAlchemy` `SQLite`
+**Stack:** `Python` `FastAPI` `SQLAlchemy` `PostgreSQL`
 
 🔗 [Repositório](https://github.com/marcus-cevolela/spiderverse-api)
 
@@ -119,90 +119,38 @@ O projeto possui seções de história, elenco, ídolos, títulos, galeria e hom
 
 ---
 
-## 🎓 Projetos acadêmicos
-
-> Estes projetos foram desenvolvidos como **trabalhos da faculdade**, não como projetos profissionais ou portfólio comercial.
-
-### 🍽️ Sabor do Bairro
-
-Projeto acadêmico desenvolvido **em grupo** para a disciplina de Desenvolvimento de Aplicações Web.
-
-Site fictício de restaurante com cardápio, novidades, contato, página institucional e elementos interativos.
-
-**Stack:** `HTML5` `CSS3` `JavaScript` `JSON`
-
-🔗 [Ver projeto](https://marcus-cevolela.github.io/sabordobairro/)
-
-🔗 [Repositório](https://github.com/marcus-cevolela/sabordobairro)
-
----
-
-### 💻 Site Pessoal
-
-Projeto acadêmico desenvolvido como atividade da faculdade para colocar em prática conceitos de **HTML5, CSS3 e JavaScript**.
-
-**Stack:** `HTML5` `CSS3` `JavaScript`
-
-🔗 [Ver projeto](https://marcus-cevolela.github.io/Site-Pessoal/)
-
-🔗 [Repositório](https://github.com/marcus-cevolela/Site-Pessoal)
-
----
-
 ## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marcus-cevolela&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcus-cevolela&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marcus-cevolela&theme=tokyonight"
+        height="180"
+        alt="GitHub Stats"
+      />
+    </td>
+    <td>
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marcus-cevolela&theme=tokyonight"
+        height="180"
+        alt="Top Languages"
+      />
+    </td>
+  </tr>
+</table>
 
 <br>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=marcus-cevolela&theme=tokyonight&hide_border=true" />
+<img
+  src="https://streak-stats.demolab.com?user=marcus-cevolela&theme=tokyonight&hide_border=true"
+  height="180"
+  alt="GitHub Streak"
+/>
 
 </div>
-
----
-
-## 📈 Minha evolução
-
-```text
-HTML / CSS
-     │
-     ▼
-JavaScript
-     │
-     ▼
-Projetos Web
-     │
-     ├──────────────► React
-     │                  │
-     │                  ▼
-     │             
-     │
-     ▼
-Python
-     │
-     ▼
-FastAPI
-     │
-     ▼
-APIs REST
-     │
-     ▼
-Banco de Dados
-     │
-     ▼
-C# / ASP.NET Core
-     │
-     ▼
-Full Stack 🚀
-```
 
 ---
 
@@ -228,9 +176,8 @@ Full Stack 🚀
 
 <div align="center">
 
-### 💙 `cevolela.dev`
+### 🧑🏾‍💻 `MARCUS CEVOLELA`
 
-**Code • Learn • Build • Repeat**
 
 <br>
 
