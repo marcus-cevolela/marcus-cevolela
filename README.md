@@ -1,71 +1,105 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Marcus Cevolela — Desenvolvedor em formação" />
+<img src="profile/header.svg" width="100%" alt="Marcus Cevolela — Ciência da Computação na UVA, 3º período. Dev full stack em formação, buscando estágio." />
 
 <br />
 
-<a href="https://github.com/marcus-cevolela?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=60A5FA" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/marcus-cevolela/"><img src="https://img.shields.io/badge/LINKEDIN-0D1220?style=for-the-badge&logo=linkedin&logoColor=7DB7FF" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/cevolela.dev/"><img src="https://img.shields.io/badge/@CEVOLELA.DEV-0D1220?style=for-the-badge&logo=instagram&logoColor=7DB7FF" alt="Instagram @cevolela.dev" /></a>
+<a href="https://github.com/marcus-cevolela?tab=repositories"><img src="https://img.shields.io/badge/REPOSIT%C3%93RIOS-015AFC?style=for-the-badge&logo=github&logoColor=F2F5FF" alt="Repositórios" /></a>
 
 </div>
 
-## <img src="profile/title-about.svg" width="880" alt="01 / Sobre mim" />
+## 01 · Sobre
 
-<div align="center">
-<img src="profile/about-card.svg" width="880" alt="Estudante de Ciência da Computação na Universidade Veiga de Almeida e Técnico em Automação Industrial pelo SENAI." />
-</div>
+`~/cevolela.dev $ cat sobre.ts`
 
-## <img src="profile/title-projects.svg" width="880" alt="02 / Projetos em destaque" />
+Estudante de **Ciência da Computação na UVA** e dev full stack em formação, apaixonado por tecnologia e desenvolvimento web. Transformo ideias em projetos práticos.
 
-<div align="center">
-<a href="https://github.com/marcus-cevolela/spiderverse-api"><img src="profile/project-spiderverse.svg" width="49%" alt="SpiderVerse API" /></a>
-<a href="https://github.com/marcus-cevolela/Site-Flamengo"><img src="profile/project-flamengo.svg" width="49%" alt="Site Flamengo" /></a>
-<a href="https://github.com/marcus-cevolela/sabordobairro"><img src="profile/project-sabor.svg" width="49%" alt="Sabor do Bairro" /></a>
-<a href="https://github.com/marcus-cevolela?tab=repositories"><img src="profile/project-borderolitteris.svg" width="49%" alt="BorderoLitteris" /></a>
-</div>
+```ts
+export const marcus = {
+  curso: "Ciência da Computação · UVA",
+  periodo: 3,
+  formacao: "Técnico em Automação Industrial · SENAI",
+  foco: ["web", "APIs", "full stack"],
+  base: "Rio de Janeiro, RJ",
+  status: "buscando estágio",
+};
+```
 
-## <img src="profile/title-stack.svg" width="880" alt="03 / Tecnologias" />
+## 02 · Projetos em destaque
 
-<div align="center">
+`~/cevolela.dev $ ls projetos/ --destaque`
+
+| Projeto | O que é | Stack |
+|:---|:---|:---|
+| **[SpiderVerse API](https://github.com/marcus-cevolela/spiderverse-api)** | API REST sobre o universo do Homem-Aranha, construída com FastAPI e banco relacional. | `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` |
+| **[Rio Explorer](https://github.com/marcus-cevolela/rio-explorer)** | Guia turístico interativo da cidade do Rio de Janeiro. | `JavaScript` `HTML` `CSS` |
+| **[Site Flamengo](https://github.com/marcus-cevolela/Site-Flamengo)** · [ver site](https://marcus-cevolela.github.io/Site-Flamengo/) | Site sobre o Flamengo com foco em responsividade, organização de layout e experiência do usuário. | `HTML5` `CSS3` `JavaScript` |
+| **[Sabor do Bairro](https://github.com/marcus-cevolela/sabordobairro)** · [ver site](https://marcus-cevolela.github.io/sabordobairro/) | Projeto em grupo da disciplina de Desenvolvimento de Aplicações Web, na UVA. | `HTML` `CSS` `JavaScript` |
+
+## 03 · Em construção
+
+`~/cevolela.dev $ git status`
+
+- [ ] **[Portfólio](https://github.com/marcus-cevolela/portfolio)**: meu portfólio pessoal com React, cenas 3D e versão em mais de um idioma. `React` `TypeScript` `Vite` `Tailwind` `Three.js`
+- [ ] **Sistema de Cashback**: em desenvolvimento.
+
+## 04 · Tecnologias
+
+`~/cevolela.dev $ cat stack.json`
+
+<p align="left">
 <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,vite,tailwind,fastapi,postgres,sqlite,git,github,postman,vscode&theme=dark&perline=9" alt="Python, Java, C, JavaScript, TypeScript, HTML5, CSS3, React, Vite, Tailwind CSS, FastAPI, PostgreSQL, SQLite, Git, GitHub, Postman, VS Code" />
-</div>
+</p>
 
-**LINGUAGENS**  
-`Python` `Java` `C` `JavaScript` `TypeScript` `HTML5` `CSS3`
+| Área | Tecnologias |
+|:---|:---|
+| **Linguagens** | `Python` `Java` `C` `JavaScript` `TypeScript` `HTML5` `CSS3` |
+| **Front-end** | `React` `Vite` `Tailwind CSS` |
+| **Back-end** | `FastAPI` `SQLAlchemy` |
+| **Banco de dados** | `PostgreSQL` `SQLite` |
+| **Ferramentas** | `Git` `GitHub` `Postman` `VS Code` |
 
-**FRONT-END**  
-`React` `Vite` `Tailwind CSS`
+## 05 · Atividade
 
-**BACK-END**  
-`FastAPI` `SQLAlchemy`
+`~/cevolela.dev $ npm run stats`
 
-**BANCO DE DADOS**  
-`PostgreSQL` `SQLite`
+<!-- STATS:START -->
+| Contribuições no último ano | Sequência atual | Maior sequência | Repositórios públicos |
+|:---:|:---:|:---:|:---:|
+| **238** | **1** dia | **11** dias | **14** |
 
-**FERRAMENTAS**  
-`Git` `GitHub` `Postman` `VS Code`
+**Linguagens mais usadas** nos repositórios públicos, por volume de código:
 
-## <img src="profile/title-stats.svg" width="880" alt="04 / Atividade no GitHub" />
+| Linguagem | | % |
+|:---|:---|---:|
+| TypeScript | `████████████████` | 26,4% |
+| JavaScript | `██████████████░░` | 23,0% |
+| HTML | `███████████░░░░░` | 18,1% |
+| CSS | `██████████░░░░░░` | 16,2% |
+| Python | `█████░░░░░░░░░░░` | 7,4% |
+| C# | `██░░░░░░░░░░░░░░` | 3,8% |
+| Outras | `███░░░░░░░░░░░░░` | 5,1% |
 
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marcus-cevolela&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=E6EDF3&rank_icon=github" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcus-cevolela&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E6EDF3" alt="Linguagens mais utilizadas" />
-</div>
+<sub>Atualizado automaticamente em 18/12/2026 pelo GitHub Actions.</sub>
+<!-- STATS:END -->
 
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=marcus-cevolela&hide_border=true&background=0D1117&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E6EDF3&dates=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="Sequência de contribuições" />
-</div>
+<p align="center">
+<img src="profile/heatmap.svg" width="100%" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+<img src="profile/heatmap-3d.svg" width="100%" alt="Contribuições no último ano em 3D: a altura de cada dia mostra quantas contribuições houve" />
+</p>
 
-## <img src="profile/title-contact.svg" width="880" alt="05 / Contato" />
+## 06 · Contato
 
-<div align="center">
+`~/cevolela.dev $ ./bora-conversar.sh`
 
-**Construindo, aprendendo e transformando ideias em código.**
+Aberto a **estágio**, projetos e boas conversas sobre tecnologia.
 
-<a href="https://github.com/marcus-cevolela">GitHub</a> · <a href="https://www.linkedin.com/">LinkedIn</a>
+- **LinkedIn:** [linkedin.com/in/marcus-cevolela](https://www.linkedin.com/in/marcus-cevolela/)
+- **Instagram:** [@cevolela.dev](https://www.instagram.com/cevolela.dev/)
+- **GitHub:** [repositórios](https://github.com/marcus-cevolela?tab=repositories)
 
-<br /><br />
-
-<img src="profile/footer.svg" width="100%" alt="Obrigado pela visita" />
-
-</div>
+<img src="profile/footer.svg" width="100%" alt="Bora construir algo junto? Obrigado pela visita." />
