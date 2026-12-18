@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D1117"/>
+    <stop offset="1" stop-color="#111C2E"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#015AFC" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#3B82F6"/>
+    <stop offset="1" stop-color="#015AFC" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="frame">
+    <rect width="1200" height="300" rx="18"/>
+  </clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<circle cx="1020" cy="40" r="210" fill="#015AFC" opacity=".08"/>
+<circle cx="1110" cy="270" r="160" fill="#38BDF8" opacity=".06"/>
+<path d="M0 245 H1200" stroke="url(#line)" stroke-width="1"/>
+<g fill="none" stroke="#3B82F6" opacity=".28" stroke-width="1.5">
+ <path d="M850 0 V300 M900 0 V300 M950 0 V300 M1000 0 V300 M1050 0 V300 M1100 0 V300"/>
+ <path d="M800 50 H1200 M800 100 H1200 M800 150 H1200 M800 200 H1200 M800 250 H1200"/>
+</g>
+<text x="72" y="105" fill="#60A5FA" font-family="monospace" font-size="16" letter-spacing="4">cevolela.dev</text>
+<text x="68" y="170" fill="#F0F6FC" font-family="Arial, sans-serif" font-size="52" font-weight="700">Marcus Cevolela</text>
+<text x="72" y="210" fill="#AAB6C5" font-family="Arial, sans-serif" font-size="21">Computer Science Student  /  Developer in progress</text>
+<text x="72" y="270" fill="#60A5FA" font-family="monospace" font-size="14">&lt; building ideas into software /&gt;</text>
+<text x="880" y="155" fill="#60A5FA" opacity=".85" font-family="monospace" font-size="56">{ }</text>
+<text x="965" y="205" fill="#60A5FA" opacity=".65" font-family="monospace" font-size="30">&lt;/&gt;</text>
+</g>
+</svg>

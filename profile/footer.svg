@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="76" viewBox="0 0 880 76">
+<rect width="880" height="76" rx="12" fill="#0D1117"/>
+<path d="M20 1 H860" stroke="#015AFC" stroke-width="2" opacity=".8"/>
+<text x="440" y="34" text-anchor="middle" fill="#E6EDF3" font-family="Arial, sans-serif" font-size="15">Obrigado pela visita.</text>
+<text x="440" y="56" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="11">cevolela.dev  •  keep building</text>
+</svg>
