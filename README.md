@@ -31,17 +31,17 @@
 
 <p align="center">
 <a href="https://github.com/marcus-cevolela/portfolio"><img src="profile/building-portfolio.svg" width="49%" alt="Portfólio (em construção): React, TypeScript, Vite, Tailwind e Three.js" /></a>
-<img src="profile/building-cashback.svg" width="49%" alt="Sistema de Cashback (em construção)" />
+<img src="profile/building-cashback.svg" width="49%" alt="Sistema de Cashback (em construção): cashback para farmácia com 3% automático por compra, validade de 30 dias e histórico por cliente. React, Python, FastAPI, SQLAlchemy e PostgreSQL" />
 </p>
 
 ## <img src="profile/title-stack.svg" width="100%" alt="04 / Tecnologias" />
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,vite,tailwind,fastapi,postgres,sqlite,git,github,postman,vscode&theme=dark&perline=9" alt="Python, Java, C, JavaScript, TypeScript, HTML5, CSS3, React, Vite, Tailwind CSS, FastAPI, PostgreSQL, SQLite, Git, GitHub, Postman, VS Code" />
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css,react,tailwind,fastapi,postgres,sqlite,git,github,postman,vscode&theme=dark&perline=8" alt="Python, Java, C, JavaScript, TypeScript, HTML5, CSS3, React, Tailwind CSS, FastAPI, PostgreSQL, SQLite, Git, GitHub, Postman, VS Code" />
 </p>
 
 <p align="center">
-<img src="profile/stack.svg" width="100%" alt="Linguagens: Python, Java, C, JavaScript, TypeScript, HTML5, CSS3. Front-end: React, Vite, Tailwind CSS. Back-end: FastAPI, SQLAlchemy. Banco de dados: PostgreSQL, SQLite. Ferramentas: Git, GitHub, Postman, VS Code." />
+<img src="profile/stack.svg" width="100%" alt="Linguagens: Python, Java, C, JavaScript, TypeScript, HTML5, CSS3. Front-end: React, Vite, Tailwind CSS. Back-end: Python, FastAPI, SQLAlchemy. Banco de dados: PostgreSQL, SQLite. Ferramentas: Git, GitHub, Postman, VS Code." />
 </p>
 
 ## <img src="profile/title-stats.svg" width="100%" alt="05 / Atividade" />
