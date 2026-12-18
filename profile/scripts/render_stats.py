@@ -1,4 +1,4 @@
-"""Desenha os SVGs de atividade a partir de profile/data/stats.json."""
+"""Desenha os SVGs de atividade (números, linguagens, heatmap 2D e 3D) a partir de profile/data/stats.json."""
 import json
 import math
 from datetime import date
@@ -22,47 +22,67 @@ def head(s, x, y, label, right=None):
         s.text(W - x, y, right, "mono", 11.5, C["ink_subtle"], anchor="end")
 
 
-README = Path(__file__).resolve().parents[2] / "README.md"
-START, END = "<!-- STATS:START -->", "<!-- STATS:END -->"
+LANG_COLOR = {  # cores do tema de código da identidade
+    "TypeScript": C["c_function"], "JavaScript": C["c_keyword"], "HTML": C["c_number"],
+    "CSS": C["c_type"], "Python": C["c_storage"], "C#": C["c_string"], "Java": C["c_variable"],
+    "C": C["c_param"],
+}
 
 
-def barra(p, n=16):
-    cheio = round(p * n)
-    return "█" * cheio + "░" * (n - cheio)
+def dias(n):
+    return "dia seguido" if n == 1 else "dias seguidos"
 
 
-def markdown():
-    """Escreve números e linguagens como Markdown no README, entre os marcadores."""
+def stats():
+    tiles = [
+        (fmt(DATA["total"]), "CONTRIBUIÇÕES", "no último ano", C["brand_bright"]),
+        (str(DATA["current_streak"]), "SEQUÊNCIA ATUAL", dias(DATA["current_streak"]), C["tip"]),
+        (str(DATA["longest_streak"]), "MAIOR SEQUÊNCIA", dias(DATA["longest_streak"]), C["ok"]),
+        (str(DATA["public_repos"]), "REPOSITÓRIOS", "públicos", C["c_storage"]),
+    ]
+    s = Svg(W, 150, "Atividade: " + "; ".join(f"{v} {a.lower()} {b}" for v, a, b, _ in tiles))
+    gap = 14
+    tw = (W - gap * 3) / 4
+    for i, (v, a, b, col) in enumerate(tiles):
+        x = i * (tw + gap)
+        backdrop(s, x=x, y=0, w=tw, h=150, r=16, halo=["tl", "tr", "bl", "br"][i], grid=False, fill=C["surface"])
+        s.add(f'<rect x="{x + 20:g}" y="22" width="22" height="4" rx="2" fill="{col}"/>')
+        s.text(x + 20, 84, v, "display", 46, C["ink"], spacing=-1)
+        s.text(x + 20, 112, a, "pixel", 10.5, col)
+        s.text(x + 20, 132, b, "mono", 11.5, C["ink_subtle"])
+    s.save("stats.svg")
+
+
+def langs():
     items = list(DATA["languages"].items())
     total = sum(v for _, v in items)
-    top = items[:6]
+    top = items[:7]
     rest = total - sum(v for _, v in top)
     if rest > 0:
         top.append(("Outras", rest))
-    upd = DATA["updated"][:10].split("-")
-    linhas = [
-        START,
-        "| Contribuições no último ano | Sequência atual | Maior sequência | Repositórios públicos |",
-        "|:---:|:---:|:---:|:---:|",
-        f"| **{fmt(DATA['total'])}** | **{DATA['current_streak']}** {'dia' if DATA['current_streak'] == 1 else 'dias'} "
-        f"| **{DATA['longest_streak']}** {'dia' if DATA['longest_streak'] == 1 else 'dias'} | **{DATA['public_repos']}** |",
-        "",
-        "**Linguagens mais usadas** nos repositórios públicos, por volume de código:",
-        "",
-        "| Linguagem | | % |",
-        "|:---|:---|---:|",
-    ]
-    maior = top[0][1]
+    rows = math.ceil(len(top) / 4)
+    h = 108 + rows * 30
+    s = Svg(W, h, "Linguagens mais usadas: " + ", ".join(f"{k} {v / total:.1%}" for k, v in top))
+    backdrop(s, halo="tl", r=16, fill=C["surface"], grid=False)
+    head(s, 24, 36, "LINGUAGENS MAIS USADAS", "repositórios públicos · por volume de código")
+    x0, bw = 24, W - 48
+    clip = s.uid("bar")
+    s.defs.append(f'<clipPath id="{clip}"><rect x="{x0}" y="56" width="{bw}" height="12" rx="6"/></clipPath>')
+    s.add(f'<g clip-path="url(#{clip})">')
+    x = x0
     for k, v in top:
-        p = v / total
-        linhas.append(f"| {k} | `{barra(v / maior)}` | {p * 100:.1f}%".replace(".", ",") + " |")
-    linhas += ["", f"<sub>Atualizado automaticamente em {upd[2]}/{upd[1]}/{upd[0]} pelo GitHub Actions.</sub>", END]
-    texto = README.read_text(encoding="utf-8")
-    if START not in texto or END not in texto:
-        print("README sem os marcadores STATS; números não atualizados")
-        return
-    a, b = texto.index(START), texto.index(END) + len(END)
-    README.write_text(texto[:a] + "\n".join(linhas) + texto[b:], encoding="utf-8")
+        w = bw * v / total
+        s.add(f'<rect x="{x:g}" y="56" width="{w + .5:g}" height="12" fill="{LANG_COLOR.get(k, C["ink_subtle"])}"/>')
+        x += w
+    s.add("</g>")
+    colw = bw / 4
+    for i, (k, v) in enumerate(top):
+        cx = x0 + (i % 4) * colw
+        cy = 102 + (i // 4) * 30
+        s.add(f'<circle cx="{cx + 5:g}" cy="{cy - 4}" r="5" fill="{LANG_COLOR.get(k, C["ink_subtle"])}"/>')
+        s.text(cx + 18, cy, k, "sans_md", 14, C["ink"])
+        s.text(cx + colw - 22, cy, f"{v / total * 100:.1f}%".replace(".", ","), "mono", 12, C["ink_subtle"], anchor="end")
+    s.save("langs.svg")
 
 
 def weeks():
@@ -173,7 +193,8 @@ def heatmap_3d():
 
 
 if __name__ == "__main__":
-    markdown()
+    stats()
+    langs()
     heatmap()
     heatmap_3d()
     print("ok")
