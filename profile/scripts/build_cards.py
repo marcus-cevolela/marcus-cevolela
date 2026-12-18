@@ -35,15 +35,15 @@ BUILDING = [  # arquivo, categoria, título, descrição, stack, rodapé, halo
     ("building-portfolio.svg", "WEB · PORTFÓLIO", "Portfólio",
      "Meu portfólio pessoal com React, cenas 3D e versão em mais de um idioma.",
      ["React", "TypeScript", "Vite", "Tailwind", "Three.js"], "abrir repositório", "tl"),
-    ("building-cashback.svg", "SISTEMA · CASHBACK", "Sistema de Cashback",
-     "Sistema de cashback em desenvolvimento. Detalhes em breve.",
-     [], "em breve", "tr"),
+    ("building-cashback.svg", "WEB · FIDELIZAÇÃO", "Sistema de Cashback",
+     "Cashback para farmácia: 3% automático em cada compra, créditos com validade de 30 dias e histórico por cliente.",
+     ["React", "Python", "FastAPI", "SQLAlchemy", "PostgreSQL"], "em breve", "tr"),
 ]
 
 STACK = [
     ("LINGUAGENS", ["Python", "Java", "C", "JavaScript", "TypeScript", "HTML5", "CSS3"]),
     ("FRONT-END", ["React", "Vite", "Tailwind CSS"]),
-    ("BACK-END", ["FastAPI", "SQLAlchemy"]),
+    ("BACK-END", ["Python", "FastAPI", "SQLAlchemy"]),
     ("BANCO DE DADOS", ["PostgreSQL", "SQLite"]),
     ("FERRAMENTAS", ["Git", "GitHub", "Postman", "VS Code"]),
 ]
