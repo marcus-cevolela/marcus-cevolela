@@ -1,6 +1,6 @@
 {
  "user": "marcus-cevolela",
- "updated": "2026-12-25T16:39Z",
+ "updated": "2026-12-26T15:44Z",
  "total": 246,
  "active_days": 65,
  "current_streak": 0,
@@ -1866,6 +1866,11 @@
   },
   {
    "date": "2026-12-25",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-26",
    "level": 0,
    "count": 0
   }
